@@ -1,11 +1,11 @@
-def outer(func):
-    def wrapper(*args,**kwargs):
-        print("Hello")
-        func(*args,**kwargs)
-    return wrapper
-def even_odd(n):
-    for num in range(1,n):
-        if num%2==0:
-            print(num)
-        else:
-            print(odd)
+import time
+from selenium import webdriver
+opts = webdriver.ChromeOptions()
+opts.add_experimental_option("detach",True)
+driver = webdriver.Chrome(opts)
+
+
+
+
+
+
